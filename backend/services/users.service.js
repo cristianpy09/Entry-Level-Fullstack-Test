@@ -13,5 +13,5 @@ export const getUsers = async () => {
 };
 
 export const createdUsers = async (data) => {
- return  await User.create(data)
+ return await User.create(data)
  }
